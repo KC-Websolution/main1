@@ -1,8 +1,10 @@
 // MODIFICA QUI i tuoi contatti
 const CONFIG = {
-  email: "info@example.com",
+const CONFIG = {
+  email: "websolutionk.c@gmail.com",
   instagram: "kc_web_solution",
-  whatsapp: "390000000000" // prefisso 39 + numero, senza + né spazi
+  whatsapp: "393384846324"
+};
 };
 
 const setLink = (sel, href, text) => document.querySelectorAll(sel).forEach(el => {
