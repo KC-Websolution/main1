@@ -6,9 +6,7 @@ a{color:var(--blue)}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 header{border-bottom:4px solid var(--navy)}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}
-.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--sky);line-height:1.1}
-.brand img{width:76px}
-.brand b{display:block;font:700 1.5rem "Source Serif 4",Georgia,serif;color:var(--navy)}
+.brand img{display:block;width:120px;height:120px}
 nav{display:flex;gap:1.5rem}
 nav a{color:var(--navy);text-decoration:none;font-weight:500;padding:.25rem 0;border-bottom:3px solid transparent}
 nav a:hover,nav [aria-current]{border-color:var(--blue)}
